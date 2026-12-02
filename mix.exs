@@ -93,8 +93,8 @@ defmodule Gallformers.MixProject do
       {:sobelow, "~> 0.13", only: [:dev, :test], runtime: false},
       {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
       # E2E browser testing (Playwright, separate from regular test suite)
-      {:fluffy, "~> 0.9.0-rc.7", only: :test},
-      {:playwright, "~> 1.65.0-rc.6", hex: :playwright_ex, only: :test}
+      {:fluffy, "~> 0.9.0-rc.8", only: :test},
+      {:playwright, "~> 1.65.0-rc.7", hex: :playwright_ex, only: :test}
     ]
   end
 
